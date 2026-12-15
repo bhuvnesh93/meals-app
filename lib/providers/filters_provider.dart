@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
 import 'package:meals_app/providers/meals_provider.dart';
 
 enum Filter { glutenFree, lactoseFree, vegetarian, vegan }
@@ -28,7 +29,7 @@ final filtersProvider =
 
 final filteredMealProvider = Provider((ref) {
   final meals = ref.watch(mealsProvider);
-  final activeFilters= ref.watch(filtersProvider);
+  final activeFilters = ref.watch(filtersProvider);
   return meals.where((meal) {
     if (activeFilters[Filter.glutenFree]! && !meal.isGlutenFree) {
       return false;
