@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:meals_app/providers/filters_provider.dart';
 
@@ -46,7 +46,7 @@ class FiltersScreen extends ConsumerWidget {
                 color: Theme.of(context).colorScheme.onSurface,
               ),
             ),
-            activeColor: Theme.of(context).colorScheme.tertiary,
+            activeThumbColor: Theme.of(context).colorScheme.tertiary,
             contentPadding: EdgeInsets.only(left: 34, right: 22),
           ),
           SwitchListTile(
@@ -68,7 +68,7 @@ class FiltersScreen extends ConsumerWidget {
                 color: Theme.of(context).colorScheme.onSurface,
               ),
             ),
-            activeColor: Theme.of(context).colorScheme.tertiary,
+            activeThumbColor: Theme.of(context).colorScheme.tertiary,
             contentPadding: EdgeInsets.only(left: 34, right: 22),
           ),
           SwitchListTile(
@@ -90,7 +90,7 @@ class FiltersScreen extends ConsumerWidget {
                 color: Theme.of(context).colorScheme.onSurface,
               ),
             ),
-            activeColor: Theme.of(context).colorScheme.tertiary,
+            activeThumbColor: Theme.of(context).colorScheme.tertiary,
             contentPadding: EdgeInsets.only(left: 34, right: 22),
           ),
           SwitchListTile(
@@ -112,7 +112,7 @@ class FiltersScreen extends ConsumerWidget {
                 color: Theme.of(context).colorScheme.onSurface,
               ),
             ),
-            activeColor: Theme.of(context).colorScheme.tertiary,
+            activeThumbColor: Theme.of(context).colorScheme.tertiary,
             contentPadding: EdgeInsets.only(left: 34, right: 22),
           ),
         ],
